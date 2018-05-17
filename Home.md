@@ -15,6 +15,24 @@ POST /api/user
     "is_active": 1
 }
 ```
+## Response
+### On Success
+```json
+{
+    "status": "OK",
+    "record": {
+        "status": "OK",
+        "user": "user"
+    }
+}
+```
+
+### On Failure
+```json
+{
+    "status": "ERROR"
+}
+```
 
 ### User Delete
 ```http

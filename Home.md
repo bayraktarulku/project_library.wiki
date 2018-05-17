@@ -1,4 +1,3 @@
-Welcome to the project_library wiki!
 # project_library
 
 Project is a written in Python.

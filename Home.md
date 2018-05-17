@@ -60,7 +60,7 @@ DELETE /api/user?id=1
     }
 }
 ```
-
+## Request
 ### User Change Password
 ```http
 PUT /api/user
@@ -72,7 +72,7 @@ PUT /api/user
     "email": "user@project.net"
 }
 ```
-
+## Request
 ### Author Create
 ```http
 POST /api/author
@@ -80,13 +80,13 @@ POST /api/author
     "fullname": "Tess Gerritsen"
 }
 ```
-
+## Request
 ### Author Delete
 ```http
 DELETE /api/user?id=1
 
 ```
-
+## Request
 ### Type Create
 ```http
 POST /api/type
@@ -94,14 +94,14 @@ POST /api/type
     "name": "Detective"
 }
 ```
-
+## Request
 ### Type Delete
 ```http
 DELETE /api/type?id=1
 
 ```
 
-
+## Request
 ### Test Script
 ```text
   ### test_script ###

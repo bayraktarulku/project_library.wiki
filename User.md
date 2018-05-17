@@ -1,9 +1,3 @@
-# project_library
-
-Project is a written in Python.
-
-## API References
-
 ## Request
 ### User Create
 ```http

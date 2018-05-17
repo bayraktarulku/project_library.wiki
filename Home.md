@@ -34,11 +34,31 @@ POST /api/user
     "status": "ERROR"
 }
 ```
-
+## Request
 ### User Delete
 ```http
 DELETE /api/user?id=1
 
+```
+## Response
+### On Success
+```json
+{
+    "status": "OK",
+    "user": {
+        "status": "OK"
+    }
+}
+```
+
+### On Failure
+```json
+{
+    "status": "OK",
+    "user": {
+        "status": "error"
+    }
+}
 ```
 
 ### User Change Password

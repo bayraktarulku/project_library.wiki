@@ -12,11 +12,3 @@ POST /api/type
 DELETE /api/type?id=1
 
 ```
-
-## Request
-### Test Script
-```text
-  ### test_script ###
-```
-
-![test_script]( ### ADDED TEST SCRIPT ###)
